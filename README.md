@@ -63,5 +63,5 @@ SYMB_Assignment/
 
 ## 📄 Usage
 
-Simply open `index.html` in a web browser to view the landing page.
+Simply open `index.html` in a web browser to view the landing page, or click [https://samarth-symb-v1.vercel.app](https://samarth-symb-v1.vercel.app) to see the hosted version.
 
