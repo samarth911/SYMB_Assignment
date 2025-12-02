@@ -1,4 +1,4 @@
-# FLATTY Landing Page
+# SYMB Assignment
 
 ## ✅ Assignment Status
 
